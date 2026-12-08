@@ -1,4 +1,5 @@
 <div align="center">
+<img src="banner.png" alt="HireCity Banner" width="100%">
 
 # HireCity
 
