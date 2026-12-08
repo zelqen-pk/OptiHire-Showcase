@@ -67,7 +67,9 @@ HireCity is an AI-powered career assistance platform designed to simplify job se
 
 ## Project Demonstration
 
-Demo video and interactive preview will be added soon.
+Watch the official OPTI HIRE product demonstration.
+
+[▶ View Product Demo](https://github.com/zelqen-pk/OptiHire-Showcase/releases/tag/v1.0)
 
 ## Source Code & Licensing
 
