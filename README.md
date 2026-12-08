@@ -47,25 +47,22 @@ HireCity is an AI-powered career assistance platform designed to simplify job se
 ## Project Screenshots
 
 ### Homepage
-![Homepage](homepage.png)
+![Homepage](homepage.jpeg)
 
 ### User Dashboard
-![Dashboard](dashboard.png)
-
-### AI CV Generator
-![CV Generator](cv-generator.png)
+![Dashboard](dashboard.jpeg)
 
 ### Professional CV Templates
-![CV Templates](cv-templates.png)
+![CV Templates](cv-templates.jpeg)
 
 ### ATS Scoring
-![ATS Scoring](ats-scoring.png)
+![ATS Scoring](ats-scoring.jpeg)
 
 ### AI Cover Letter Generator
-![Cover Letter](cover-letter.png)
+![Cover Letter](cover-letter.jpeg)
 
 ### Live Job Search
-![Live Jobs](live-jobs.png)
+![Live Jobs](live-jobs.jpeg)
 
 
 ## Project Demonstration
