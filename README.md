@@ -1,63 +1,76 @@
-# 🚀 HireCity — AI-Powered Career Assistance Platform
+<div align="center">
+
+# HireCity
+
+### AI-Powered Career & Job Assistance Platform
 
 Developed by **Zelqen**
 
-## 📌 Project Overview
+![AI Powered](https://img.shields.io/badge/AI-Powered-0078D4?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-Flask-3776AB?style=for-the-badge)
+![Status](https://img.shields.io/badge/Project-Showcase-success?style=for-the-badge)
 
-HireCity is an AI-powered career assistance platform designed to help job seekers create professional resumes, improve ATS compatibility, generate cover letters, and discover relevant job opportunities.
-
-## ✨ Key Features
-
-- AI-Powered CV Generator
-- Multiple Professional CV Templates
-- ATS Compatibility Scoring
-- AI-Based CV Analysis
-- AI Cover Letter Generator
-- Live Job Listings
-- Personalized Job Recommendations
-- User Profile Management
-- CV Upload and PDF Export
-- User Authentication
-- Interactive Dashboard
-
-## 🛠️ Technology Stack
-
-- Python
-- Flask
-- MySQL
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
-- Google Gemini API
-- JSearch API
-- Docker
-
-## 🖥️ Live Demo
-
-Coming Soon
-
-## 📸 Project Screenshots
-
-Coming Soon
-
-## 🔒 Source Code
-
-This repository is a public project showcase.
-The original source code is private and proprietary.
-
-## 👨‍💻 Developer
-
-**Muhammad Huzaifa**
-
-Founder of Zelqen
-
-[LinkedIn](https://www.linkedin.com/in/muhammad-huzaifa-4a06b82aa/)
-
-[Zelqen GitHub](https://github.com/zelqen-pk)
+</div>
 
 ---
 
-© 2026 Zelqen. All rights reserved.
+## Project Overview
+
+HireCity is an AI-powered career assistance platform designed to simplify job searching, professional CV creation, and career development.
+
+## Key Features
+
+| Feature | Description |
+|---|---|
+| AI CV Generator | Generate professional CVs |
+| CV Templates | Multiple professional CV designs |
+| ATS Scoring | Evaluate CV compatibility |
+| CV Analysis | AI-powered improvement suggestions |
+| Cover Letter | Generate personalized cover letters |
+| Live Jobs | Explore available job opportunities |
+| Job Recommendations | Discover relevant job opportunities |
+| User Dashboard | Manage profiles and career documents |
+| PDF Export | Export professional CVs |
+
+## Technology Stack
+
+- Python
+- Flask
+- HTML, CSS & JavaScript
+- Bootstrap
+- MySQL
+- Google Gemini API
+- JSearch API
+- PDFKit
+
+## Project Screenshots
+
+Screenshots will be added soon.
+
+## Project Demonstration
+
+Demo video and interactive preview will be added soon.
+
+## Source Code & Licensing
+
+HireCity is a proprietary software project developed by Zelqen.
+
+This public repository is intended for portfolio and product demonstration purposes only. The original application source code is maintained privately.
+
+## Developed By
+
+**Zelqen — Software & Technology Solutions**
+
+- [Company GitHub](https://github.com/zelqen-pk)
+- [LinkedIn](https://www.linkedin.com/company/zelqen/)
+- Email: zelqenpak@gmail.com
+
+---
+
+<div align="center">
 
 **Building Software. Empowering Businesses.**
+
+Copyright © 2026 Zelqen. All rights reserved.
+
+</div>
